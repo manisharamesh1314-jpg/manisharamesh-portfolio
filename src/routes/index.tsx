@@ -17,7 +17,6 @@ import {
   GraduationCap,
   Lock,
   Fingerprint,
-  KeyRound,
   Eye,
   Trophy,
   Award,
@@ -490,14 +489,26 @@ function Projects() {
           liveUrl="https://med-mind-black.vercel.app"
         />
         <ProjectCard
-          tag="Cybersecurity Web Tool"
-          title="Password Strength Evaluator"
-          subtitle="Cybersecurity Web Tool"
-          description="Developing a web-based cybersecurity tool that evaluates password strength based on password length, character diversity, and common security weaknesses, with the goal of improving password security awareness."
-          features={["HTML5", "CSS3", "JavaScript"]}
-          accent="from-[var(--neon-cyan)] to-[var(--neon-blue)]"
-          icon={<KeyRound className="h-6 w-6" />}
-          status="Under Development"
+          tag="AI · Research · NLP"
+          title="NoveltyRadar AI"
+          subtitle="AI-Powered Research Idea Evaluation Platform"
+          description="NoveltyRadar AI is a student-focused research evaluation platform designed to help students assess their research ideas by comparing them with existing academic publications. It uses NLP-based semantic similarity techniques to identify related research and provide insights into the relationship between submitted ideas and existing studies."
+          features={[
+            "React",
+            "TypeScript",
+            "Vite",
+            "Tailwind CSS",
+            "Python",
+            "FastAPI",
+            "SQLite",
+            "Sentence Transformers (all-MiniLM-L6-v2)",
+            "Cosine Similarity",
+            "OpenAlex",
+            "arXiv",
+            "Semantic Scholar",
+          ]}
+          accent="from-[var(--neon-blue)] to-[var(--neon-purple)]"
+          icon={<BrainCircuit className="h-6 w-6" />}
         />
 
       </div>
@@ -564,12 +575,6 @@ function ProjectCard({
           >
             <Github className="h-4 w-4" /> GitHub
           </a>
-        )}
-        {!liveUrl && !githubUrl && (
-          <div className="flex items-center gap-2 text-foreground/70">
-            <ExternalLink className="h-4 w-4" />
-            <span className="font-mono">Case study available on request</span>
-          </div>
         )}
       </div>
     </article>
